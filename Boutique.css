@@ -1,0 +1,375 @@
+ body{
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    background-color:#EEF0FA;
+}
+header{
+    background-color: #0a163a;
+    height: 104px;
+    width: 100%;
+}
+.header{
+ 
+    height: 100px;
+    width: 100%;
+    display: flex;
+}
+.logo{
+   
+     width:140px;
+     height:60%;
+     overflow-y: hidden;
+     margin-top: 18px;
+     margin-left: 42px;
+}
+.R{
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 500px;
+}
+.H{
+    border-radius: 10px;
+    height: 50%;
+    width: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+a{
+    text-decoration: none;
+}
+.H a{
+      font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+       color:#FFD93D;
+}
+.H a:hover{
+    color:#0a163a; ;
+}
+.H:hover {
+     border: 2px solid#FFD93D ;
+     border-radius: 10px;
+     background-color:#FFD93D ; 
+     transition: 2s;
+     transform: scale(1.1);
+}
+.c{
+   
+    height: 60%;
+    width: 10%;
+    margin-top: 18px;
+    margin-left: 700px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.D{
+    height: 70%;
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;  
+}
+.D button{
+    margin-left: auto;
+    background-color: #FFD93D;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border-radius: 20px;
+    cursor: pointer;
+}
+main{
+   
+    height:1450px;
+    width: 100%;
+    
+}
+.Accueil{
+     
+    background-color: #0a163a;
+    height: 100px;
+    width: 100%;
+    display: flex;
+}
+.separator{
+    height: 2px;
+    width: 100%;
+    background-color: #FFD93D;
+}
+.Accueil img{
+    margin-left: 300px;
+}
+.N{
+     
+    width: 100%;
+    height: 100%;
+    display:flex;
+    align-items: center;
+}
+marquee p{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #FFD93D;
+    font-size: 25px;
+}
+.T{
+    
+    border : 2px solid #0a163a;
+    height: 400px;
+    width: 100%;
+    background-image: url("IMAGE/daa16cee-544e-4789-a4d8-3a9f9c06198b.jpeg");
+    background-size: cover;
+    background-position: center;
+    height: 78vh;
+    width: 100vw;
+}
+.x{
+    
+    height: 70%;
+    width: 40%;
+    margin-left: 5px;
+    margin-top: 120px;
+}
+.S{
+    height: 100px;
+    width: 55%;
+    margin-left: 80px;
+    display: flex;
+    align-items: center;
+    color: white;
+    margin-top: 50px;
+}
+.S p{
+    font-size: 100px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.q{
+    
+     height: 80px;    
+     width: 80%;
+     margin-left: 80px;
+     color: white;
+     margin-top: 20px;
+     display: flex;
+     align-items: center;
+}
+.q p{
+   
+    font-size: 50px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.W{
+     height: 80px;    
+     width: 110%;
+     margin-left: 80px;
+     color: white;
+     margin-top: 10px;
+     display: flex;
+     align-items: center;
+     
+}
+.W p{
+    font-size: 30px;
+    font-family:'Courier New', Courier, monospace;  
+}
+.g{
+     
+  
+    margin-top: 50px;
+    height: 70px;
+    width: 50%;
+    margin-left: 80px;
+    border-radius: 15px;
+    background-color: #FFD93D;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.g a{
+    font-size: 20px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #0a163a;
+}
+.g:hover{
+   transform:translateY(-20px);
+   transition: 1s;
+}
+.p{
+    
+    height: 70px;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 30px;
+}
+.ff{
+     
+    height: 7px;
+    width: 35%;
+    background-color: #0a163a;
+    border-radius: 20px;   
+}
+.gg{
+   
+    width: 200px;
+    display: flex;
+    justify-content: center;
+}
+.gg p{
+   color:#0a163a  ;
+   font-size: 30px;
+   font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.PRODUIT{
+     border: 2px solid #0a163a;
+    height: 490px;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;  
+}
+.K{
+    
+    border-radius: 15px;
+    height: 85%;
+    width: 14%;
+    background-color: white;  
+    box-shadow: 0 0 10px 5px rgba(0,0,0,0.1); 
+}
+.K:hover{
+    transform: translateY(-10px);
+    transition: 1s;
+    box-shadow: 0px 4px 10px #FFD93D;
+}
+.KK{
+    
+    height: 40%;
+    width:90% ;
+    margin-top: 8px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.o{
+   
+    height: 40px;
+    width: 90%;
+    margin-top: 5px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    align-items: center;
+}
+.o p{
+    font-size: 20px;
+    font-family:fantasy;
+    color: #0a163a;
+}
+.L{
+
+    height: 55px ;
+    width:90% ;
+    margin-left: auto;
+    margin-right: auto;
+    
+}
+.L p{
+    color: #0a163a;
+    font-size: 17px;
+    font-family: 'Courier New', Courier, monospace;
+    margin-top: 0px;
+}
+.prix{
+     
+    height:40px ;
+    width: 90%;
+    margin-top: 8px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    align-items: center;
+}
+.prix p{
+     font-size: 20px;
+    font-family:fantasy;
+    color: #0a163a;
+}
+.etoile{
+     
+    height: 20px ;
+    width: 50%;
+    Margin-top:8px;
+    margin-left:10px;
+    DISPLAY: flex;
+    align-items: center;
+}
+.panier{
+   
+    border-radius: 15px;
+    height: 40px ;
+    width: 70%;
+    margin-top: 12px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0a163a;
+    cursor: pointer;
+}
+.panier:hover{
+    background-color: #FFD93D;
+    color: #0a163a;
+    transition: 1s;
+}
+.panier p{
+    text-align: center;
+    color:#EEF0FA; 
+    font-family: cursive;
+}
+footer{
+   
+    height: 70px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    background-color: #0a163a;
+}
+.FA{
+   
+    height: 60%;
+    width: 60%;
+    margin-left: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.FA p{
+    color: white;
+    font-family: cursive;
+     border: 2px solid #0a163a;
+}
+.FB{
+   
+    height: 40%;
+    width: 15%;
+    margin-left:20%;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+
+
+
+
+
+
+/* ===== Effet 3D du hero ===== */
+.T{ position: relative; overflow: hidden; perspective: 900px; }
+.T.t3d{ background: radial-gradient(circle at 72% 55%, #1b237a, #050a26 65%); }
+.T canvas{ position: absolute; top: 0; right: 0; width: 55%; height: 100%; }
+.x{ position: relative; z-index: 1; transform-style: preserve-3d; transition: transform .2s ease-out; }
+.S p{ text-shadow: 1px 1px #c9a200, 2px 2px #b38f00, 3px 3px #9c7d00, 4px 4px #866b00, 8px 10px 18px rgba(0,0,0,.6); }
